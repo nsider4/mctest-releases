@@ -15,15 +15,15 @@ bots) itself, each checked against a pinned checksum.
 macOS and Linux:
 
 ```sh
-curl -fLO https://github.com/nsider4/mctest-releases/releases/download/v0.6.0/mctest-0.6.0.tar.gz
-curl -fLO https://github.com/nsider4/mctest-releases/releases/download/v0.6.0/mctest-0.6.0.tar.gz.sha256
-shasum -a 256 -c mctest-0.6.0.tar.gz.sha256      # Linux: sha256sum -c
-tar -xzf mctest-0.6.0.tar.gz                      # makes mctest/
+curl -fLO https://github.com/nsider4/mctest-releases/releases/download/v0.6.1/mctest-0.6.1.tar.gz
+curl -fLO https://github.com/nsider4/mctest-releases/releases/download/v0.6.1/mctest-0.6.1.tar.gz.sha256
+shasum -a 256 -c mctest-0.6.1.tar.gz.sha256      # Linux: sha256sum -c
+tar -xzf mctest-0.6.1.tar.gz                      # makes mctest/
 ./mctest/mctest license activate                  # asks for your license key
 ```
 
-Windows (PowerShell): download the same two files, compare `Get-FileHash mctest-0.6.0.tar.gz` with the `.sha256`,
-then `tar -xzf mctest-0.6.0.tar.gz` and `mctest\mctest.cmd license activate`.
+Windows (PowerShell): download the same two files, compare `Get-FileHash mctest-0.6.1.tar.gz` with the `.sha256`,
+then `tar -xzf mctest-0.6.1.tar.gz` and `mctest\mctest.cmd license activate`.
 
 Put the `mctest` folder on your PATH, then in your plugin's folder: `mctest init`, `mctest run`, or `mctest dashboard`.
 
